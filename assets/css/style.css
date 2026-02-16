@@ -1,0 +1,245 @@
+/*   Theme default css */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+/* ======font family=========
+
+*/
+
+:root {
+	--thmColor: 000;
+	--textColor: fff;
+
+	--f18: 18px;
+	--f20: 20px;
+	--f22: 22px;
+	--f24: 24px;
+	--f28: 28px;
+	--f30: 30px;
+	--f32: 32px;
+	--f36: 36px;
+	--f40: 40px;
+	--f48: 48px;
+}
+
+body {
+	font-weight: 500;
+	font-size: 16px;
+	margin: 0;
+	padding: 0;
+	font-family: "Manrope", sans-serif;
+}
+
+img {
+	max-width: 100%;
+}
+
+button {
+	cursor: pointer;
+	border: none;
+	padding: 0;
+	background: none;
+}
+
+a:focus,
+button:focus {
+	text-decoration: none;
+	outline: none;
+}
+
+a:focus,
+a:hover {
+	text-decoration: none;
+}
+
+a,
+button {
+	color: inherit;
+	outline: medium none;
+	text-decoration: none;
+}
+
+button:focus,
+input:focus,
+input:focus,
+textarea,
+textarea:focus {
+	outline: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin-top: 0px;
+	font-weight: 700;
+	margin: 0;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+	color: inherit;
+}
+
+h1 {
+	font-size: 40px;
+}
+
+h2 {
+	font-size: 35px;
+}
+
+h3 {
+	font-size: 20px;
+}
+
+p {
+	margin: 0;
+}
+
+h4 {
+	font-size: 22px;
+}
+
+h5 {
+	font-size: 18px;
+}
+
+h6 {
+	font-size: 16px;
+}
+
+ul {
+	margin: 0px;
+	padding: 0px;
+}
+
+li {
+	list-style: none;
+}
+
+/* default-css END 
+================================== */
+
+/*============ Area Start =============*/
+.footer {
+	padding: 80px 0;
+}
+
+footer.footer h3 {
+	text-transform: uppercase;
+}
+.container {
+	max-width: 1200px;
+	margin: auto;
+	padding: 0 20px;
+}
+.footer__info {
+	margin-bottom: 80px;
+}
+
+.footer__info p {
+	font-size: 15px;
+}
+
+.footer__info ul {
+	display: flex;
+	margin: 30px 0 0;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.footer__info ul li a {
+	display: flex;
+	align-items: center;
+	gap: 40px;
+	font-weight: 500;
+	font-size: 14px;
+}
+
+.footer__info ul li a picture {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 30px;
+}
+
+
+.footer__content > p {
+	margin-bottom: 16px;
+	opacity: 0.5;
+	font-size: 14px;
+}
+
+.footer__content > p a {
+	text-decoration: underline;
+}
+.footer__content-top {
+	display: flex;
+	gap: 50px;
+	margin-bottom: 50px;
+}
+
+.footer__content-top a {
+    display: block;
+    max-width: 200px;
+}
+
+.footer__content-top p {
+	font-size: 15px;
+}
+
+.footer__content-top span {
+	flex-shrink: 0;
+	width: 1px;
+	height: 60px;
+	background: #dedede;
+	display: block;
+}
+/*============ Area End =============*/
+
+/*============ responsive start =============*/
+
+/* Normal screen :992px. */
+@media (min-width: 992px) and (max-width: 1200px) {
+}
+
+/* Tablet screen :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+}
+
+/* small screen :320px. */
+@media (max-width: 767px) {
+	.footer__content-top {
+		flex-direction: column;
+		gap: 20px;
+		text-align: center;
+	}
+
+.footer {
+    padding: 50px 0;
+}
+
+footer.footer h3 {
+    font-size: 24px;
+}
+
+.footer__content-top p {
+    font-size: 16px;
+}
+
+.footer__content-top a {
+    display: block;
+    max-width: 180px;
+    margin: auto;
+}
+
+	.footer__content-top span {
+		height: 1px;
+		width: 100%;
+	}
+}
